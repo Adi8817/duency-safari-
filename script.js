@@ -9,57 +9,12 @@
     return "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(msg || "Hi DUENCY, I'm a safari business owner and I'd like a free consultation about my website.");
   }
 
-  /* ---- East African (+ relevant) country dial codes ---- */
-  var COUNTRIES = [
-    { c: "Kenya", f: "🇰🇪", d: "+254" },
-    { c: "Tanzania", f: "🇹🇿", d: "+255" },
-    { c: "Uganda", f: "🇺🇬", d: "+256" },
-    { c: "Burundi", f: "🇧🇮", d: "+257" },
-    { c: "Rwanda", f: "🇷🇼", d: "+250" },
-    { c: "South Africa", f: "🇿🇦", d: "+27" },
-    { c: "Ethiopia", f: "🇪🇹", d: "+251" },
-    { c: "Zambia", f: "🇿🇲", d: "+260" },
-    { c: "Zimbabwe", f: "🇿🇼", d: "+263" },
-    { c: "Botswana", f: "🇧🇼", d: "+267" },
-    { c: "Mozambique", f: "🇲🇿", d: "+258" },
-    { c: "Malawi", f: "🇲🇼", d: "+265" },
-    { c: "DR Congo", f: "🇨🇩", d: "+243" },
-    { c: "Somalia", f: "🇸🇴", d: "+252" },
-    { c: "South Sudan", f: "🇸🇸", d: "+211" },
-    { c: "Namibia", f: "🇳🇦", d: "+264" }
-  ];
-
-  function populateCountrySelects() {
-    var sels = document.querySelectorAll(".country-code");
-    sels.forEach(function (sel) {
-      COUNTRIES.forEach(function (o) {
-        var opt = document.createElement("option");
-        opt.value = o.d;
-        opt.textContent = o.f + " " + o.d;
-        opt.setAttribute("data-c", o.c);
-        sel.appendChild(opt);
-      });
-    });
-  }
-
   /* ---- WhatsApp links ---- */
   function wireWhatsApp() {
     document.querySelectorAll("[data-wa]").forEach(function (a) {
       a.setAttribute("href", waLink(a.getAttribute("data-wa-msg")));
       a.setAttribute("target", "_blank");
       a.setAttribute("rel", "noopener");
-    });
-  }
-
-  /* ---- Smooth scroll to form ---- */
-  function wireScrollLinks() {
-    document.querySelectorAll('a[href^="#"]').forEach(function (a) {
-      a.addEventListener("click", function (e) {
-        var id = a.getAttribute("href");
-        if (id.length < 2) return;
-        var t = document.querySelector(id);
-        if (t) { e.preventDefault(); t.scrollIntoView({ behavior: "smooth", block: "start" }); }
-      });
     });
   }
 
@@ -166,9 +121,7 @@
   }
 
   function init() {
-    populateCountrySelects();
     wireWhatsApp();
-    wireScrollLinks();
     wireHeader();
     wireReveal();
     wireForms();

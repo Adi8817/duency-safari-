@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="assets/css/styles.css" />
+<link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
@@ -65,7 +65,7 @@
           <div class="url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>your-safari-company.com</div>
         </div>
         <div class="browser-body">
-          <image-slot id="hero-mock" placeholder="Drop a mockup / safari hero image" fit="cover"></image-slot>
+          <img class="img-placeholder" alt="Safari website mockup" loading="lazy" />
         </div>
       </div>
       <div class="hero-float f1">
@@ -577,27 +577,27 @@
   <div class="portfolio-scroll">
     <div class="pf-card reveal">
       <div class="pf-bar"><div class="dots"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i></div><span class="u">kileleclimb.com</span></div>
-      <div class="pf-shot"><image-slot id="pf-1" placeholder="Drop kileleclimb.com screenshot"></image-slot></div>
+      <div class="pf-shot"><img class="img-placeholder" alt="Kilele Climb website screenshot" loading="lazy" /></div>
       <div class="pf-foot"><div><div class="nm">Kilele Climb</div><div class="vt">Mountain trekking &amp; safari</div></div><a href="https://kileleclimb.com" target="_blank" rel="noopener">Visit <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" style="width:13px;height:13px"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
     </div>
     <div class="pf-card reveal">
       <div class="pf-bar"><div class="dots"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i></div><span class="u">lightsonafrica.com</span></div>
-      <div class="pf-shot"><image-slot id="pf-2" placeholder="Drop lightsonafrica.com screenshot"></image-slot></div>
+      <div class="pf-shot"><img class="img-placeholder" alt="Lights on Africa website screenshot" loading="lazy" /></div>
       <div class="pf-foot"><div><div class="nm">Lights on Africa</div><div class="vt">Luxury East Africa safaris</div></div><a href="https://lightsonafrica.com" target="_blank" rel="noopener">Visit <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" style="width:13px;height:13px"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
     </div>
     <div class="pf-card reveal">
       <div class="pf-bar"><div class="dots"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i></div><span class="u">curlisstourssafaris.com</span></div>
-      <div class="pf-shot"><image-slot id="pf-3" placeholder="Drop curlisstourssafaris.com screenshot"></image-slot></div>
+      <div class="pf-shot"><img class="img-placeholder" alt="Curliss Tours &amp; Safaris website screenshot" loading="lazy" /></div>
       <div class="pf-foot"><div><div class="nm">Curliss Tours &amp; Safaris</div><div class="vt">Tailor-made tour packages</div></div><a href="https://curlisstourssafaris.com" target="_blank" rel="noopener">Visit <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" style="width:13px;height:13px"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
     </div>
     <div class="pf-card reveal">
       <div class="pf-bar"><div class="dots"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i></div><span class="u">tanzanialocalguidedadventures.com</span></div>
-      <div class="pf-shot"><image-slot id="pf-4" placeholder="Drop tanzanialocalguidedadventures.com screenshot"></image-slot></div>
+      <div class="pf-shot"><img class="img-placeholder" alt="Tanzania Local Guided Adventures website screenshot" loading="lazy" /></div>
       <div class="pf-foot"><div><div class="nm">Tanzania Local Guided Adventures</div><div class="vt">Guided Tanzania expeditions</div></div><a href="https://tanzanialocalguidedadventures.com" target="_blank" rel="noopener">Visit <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" style="width:13px;height:13px"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
     </div>
     <div class="pf-card reveal">
       <div class="pf-bar"><div class="dots"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i></div><span class="u">kenyaexpeditionltd.com</span></div>
-      <div class="pf-shot"><image-slot id="pf-5" placeholder="Drop kenyaexpeditionltd.com screenshot"></image-slot></div>
+      <div class="pf-shot"><img class="img-placeholder" alt="Kenya Expedition Ltd website screenshot" loading="lazy" /></div>
       <div class="pf-foot"><div><div class="nm">Kenya Expedition Ltd</div><div class="vt">Kenya safari specialists</div></div><a href="https://kenyaexpeditionltd.com" target="_blank" rel="noopener">Visit <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" style="width:13px;height:13px"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
     </div>
   </div>
@@ -671,7 +671,24 @@
         <div class="field">
           <label>Phone Number <span class="req">*</span></label>
           <div class="phone-row">
-            <select class="country-code" name="dialCode" required></select>
+            <select class="country-code" name="dialCode" required>
+              <option value="+254">🇰🇪 +254</option>
+              <option value="+255">🇹🇿 +255</option>
+              <option value="+256">🇺🇬 +256</option>
+              <option value="+257">🇧🇮 +257</option>
+              <option value="+250">🇷🇼 +250</option>
+              <option value="+27">🇿🇦 +27</option>
+              <option value="+251">🇪🇹 +251</option>
+              <option value="+260">🇿🇲 +260</option>
+              <option value="+263">🇿🇼 +263</option>
+              <option value="+267">🇧🇼 +267</option>
+              <option value="+258">🇲🇿 +258</option>
+              <option value="+265">🇲🇼 +265</option>
+              <option value="+243">🇨🇩 +243</option>
+              <option value="+252">🇸🇴 +252</option>
+              <option value="+211">🇸🇸 +211</option>
+              <option value="+264">🇳🇦 +264</option>
+            </select>
             <input type="tel" name="phone" placeholder="700 123 456" required />
           </div>
           <span class="msg">Please enter a valid phone number</span>
@@ -870,7 +887,24 @@
         <div class="field">
           <label>Phone Number <span class="req">*</span></label>
           <div class="phone-row">
-            <select class="country-code" name="dialCode" required></select>
+            <select class="country-code" name="dialCode" required>
+              <option value="+254">🇰🇪 +254</option>
+              <option value="+255">🇹🇿 +255</option>
+              <option value="+256">🇺🇬 +256</option>
+              <option value="+257">🇧🇮 +257</option>
+              <option value="+250">🇷🇼 +250</option>
+              <option value="+27">🇿🇦 +27</option>
+              <option value="+251">🇪🇹 +251</option>
+              <option value="+260">🇿🇲 +260</option>
+              <option value="+263">🇿🇼 +263</option>
+              <option value="+267">🇧🇼 +267</option>
+              <option value="+258">🇲🇿 +258</option>
+              <option value="+265">🇲🇼 +265</option>
+              <option value="+243">🇨🇩 +243</option>
+              <option value="+252">🇸🇴 +252</option>
+              <option value="+211">🇸🇸 +211</option>
+              <option value="+264">🇳🇦 +264</option>
+            </select>
             <input type="tel" name="phone" placeholder="700 123 456" required />
           </div>
           <span class="msg">Please enter a valid phone number</span>
@@ -935,35 +969,35 @@
 
     <div class="faq-wrap mt-l reveal">
       <details class="faq-item">
-        <summary>How much does a safari website cost? <span class="q-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <summary><span class="q-text">How much does a safari website cost?</span> <span class="q-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
         <div class="faq-a"><p>Our Professional package ranges from <b>$500–$1,200</b> and Premium from <b>$1,200–$3,000</b> — all one-time, with no recurring fees. The exact cost depends on the number of pages, features and packages you need. Submit the form for a precise quote.</p></div>
       </details>
       <details class="faq-item">
-        <summary>Are there any monthly or recurring charges? <span class="q-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <summary><span class="q-text">Are there any monthly or recurring charges?</span> <span class="q-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
         <div class="faq-a"><p>No. Everything is a <b>one-time cost</b>. There are no subscriptions, no renewal fees and no per-module charges. Your features and admin panel are yours for life.</p></div>
       </details>
       <details class="faq-item">
-        <summary>I'm not technical at all — can I still manage my website? <span class="q-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <summary><span class="q-text">I'm not technical at all — can I still manage my website?</span> <span class="q-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
         <div class="faq-a"><p>Absolutely. We hand you a simple admin panel where you can add, edit and remove itineraries, parks, accommodation and blog posts yourself — no coding needed. We also guide you through it after go-live.</p></div>
       </details>
       <details class="faq-item">
-        <summary>Will my website actually bring leads from the USA &amp; UK? <span class="q-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <summary><span class="q-text">Will my website actually bring leads from the USA &amp; UK?</span> <span class="q-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
         <div class="faq-a"><p>Your website is built to win international trust and convert visitors into enquiries. Paired with SEO and ads — and the targeted landing pages we build during the marketing stage — it becomes the foundation for quality leads from high-value travellers.</p></div>
       </details>
       <details class="faq-item">
-        <summary>How long does it take to build my safari website? <span class="q-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <summary><span class="q-text">How long does it take to build my safari website?</span> <span class="q-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
         <div class="faq-a"><p>Timelines depend on the package and number of pages, but most safari websites go live within a few weeks. You'll get a dedicated project manager (Premium) and clear milestones from day one.</p></div>
       </details>
       <details class="faq-item">
-        <summary>Can you redesign my existing website instead of starting over? <span class="q-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <summary><span class="q-text">Can you redesign my existing website instead of starting over?</span> <span class="q-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
         <div class="faq-a"><p>Yes. We redesign existing safari sites, fine-tune them, or build brand-new ones from scratch — whichever gives you the best results. Just tell us in the form what you need.</p></div>
       </details>
       <details class="faq-item">
-        <summary>Do you offer payment in instalments (EMI)? <span class="q-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <summary><span class="q-text">Do you offer payment in instalments (EMI)?</span> <span class="q-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
         <div class="faq-a"><p>Yes. Professional comes with a 2-EMI option and Premium offers multiple EMI options, so you can spread the one-time cost comfortably.</p></div>
       </details>
       <details class="faq-item">
-        <summary>What do I get for free with the Premium package? <span class="q-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <summary><span class="q-text">What do I get for free with the Premium package?</span> <span class="q-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
         <div class="faq-a"><p>Premium includes every safari feature, up to 10 countries, unlimited revisions, plus a <b>$650 bonus</b>: 1 month free SEO support and 3 months free maintenance. Book a demo and decide with us, and you'll also get free domain, hosting &amp; SSL.</p></div>
       </details>
     </div>
@@ -1010,7 +1044,7 @@
       <div class="footer-col">
         <h4>Get in touch</h4>
         <a href="tel:+918984315274"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> +91-8984315274</a>
-        <a href="mailto:sales@duency.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg> sales@duency.com</a>
+        <a href="/cdn-cgi/l/email-protection#3744565b52447753425259544e1954585a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg> <span class="__cf_email__" data-cfemail="5724363b32241733223239342e7934383a">[email&#160;protected]</span></a>
         <a data-wa data-wa-msg="Hi DUENCY, I'd like to talk about a safari website."><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1 0 12 2z"/></svg> Chat on WhatsApp</a>
       </div>
       <div class="footer-col">
@@ -1037,7 +1071,6 @@
   </a>
 </div>
 
-<script src="assets/js/image-slot.js"></script>
-<script src="assets/js/script.js"></script>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="script.js"></script>
 </body>
 </html>
