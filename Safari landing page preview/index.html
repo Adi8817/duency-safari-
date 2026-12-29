@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Safari landing page preview</title>
+<meta name="claude:search" content="Interactive preview of the DUENCY for Safari landing page with its official logo. Switch between desktop, tablet and phone widths, jump to any section, and try the buttons and forms. A website viewer or responsive design tester.">
+<style>
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{color-scheme:light;display:flex;flex-direction:column;background:#d8d8d4;color:#111;font:15px/1.4 "Hanken Grotesk",system-ui,sans-serif}
+header{background:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding:8px 16px}
+h1{font-size:16px;margin:0;font-weight:600}
+.sizes{display:flex;gap:4px}
+button,select{font:inherit;font-size:16px;min-height:44px;padding:0 14px;border:1px solid #bbb;background:#fff;color:#111;border-radius:6px;cursor:pointer}
+button[aria-pressed=true]{background:#111;color:#fff;border-color:#111}
+:focus-visible{outline:3px solid #1c4a87;outline-offset:2px}
+label{display:flex;align-items:center;gap:8px}
+label[hidden]{display:none}
+select{max-width:260px}
+.info{color:#444;font-size:13px;margin:0 0 0 auto}
+#stage{flex:1;overflow:hidden;position:relative}
+iframe{position:absolute;top:0;border:0;background:#fff;transform-origin:0 0}
+@media(max-width:700px){.info{margin:0}h1{display:none}select{max-width:60vw}}
+</style>
+</head>
+<body>
+<header>
+<h1>Your page, new hero</h1>
+<div class="sizes" role="group" aria-label="Screen size">
+<button id="b-desktop" data-w="1440">Desktop</button><button id="b-tablet" data-w="820">Tablet</button><button id="b-phone" data-w="390">Phone</button>
+</div>
+<label id="jumpbox" hidden>Section <select id="jump"></select></label>
+<p class="info" id="info"></p>
+</header>
+<div id="stage"><iframe id="site" src="site/index.html" title="Existing Safari landing page"></iframe></div>
+<script>
+{
+const $=i=>document.getElementById(i),stage=$('stage'),frame=$('site'),btns=[...document.querySelectorAll('[data-w]')];
+let w=innerWidth<700?390:1440;
+const names=['Hero','Pain points','Challenges and solutions','Safari demand','Who it is for','Features','Packages','Comparison table','Premium bonus','Why international','Target customers','Why DUENCY','Meet the team','Portfolio','Video testimonial','Quote form','What is included','Reviews','Limited offer and demo form','FAQ','Extra offer','Footer'];
+const fit=()=>{
+  const W=stage.clientWidth,H=stage.clientHeight,s=Math.min(1,W/w);
+  frame.style.width=w+'px';frame.style.height=H/s+'px';
+  frame.style.transform='scale('+s+')';frame.style.left=Math.max(0,(W-w*s)/2)+'px';
+  btns.forEach(b=>b.setAttribute('aria-pressed',+b.dataset.w===w));
+  $('info').textContent=w+' px wide'+(s<1?', shown at '+Math.round(s*100)+'%':'');
+};
+btns.forEach(b=>b.onclick=()=>{w=+b.dataset.w;fit()});
+const ro=new ResizeObserver(fit);ro.observe(stage);
+const wire=()=>{
+  let els;try{els=[...frame.contentDocument.querySelectorAll('section,footer')]}catch(e){return}
+  if(els.length!==names.length)return;
+  $('jump').replaceChildren(...names.map((n,i)=>new Option((i+1)+'. '+n,i)));
+  $('jump').onchange=e=>els[e.target.value].scrollIntoView({behavior:'instant'});
+  $('jumpbox').hidden=false;
+};
+frame.addEventListener('load',wire);
+try{if(frame.contentDocument.readyState==='complete')wire()}catch(e){}
+fit();
+}
+</script>
+</body>
+</html>
