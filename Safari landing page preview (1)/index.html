@@ -26,7 +26,7 @@ iframe{position:absolute;top:0;border:0;background:#fff;transform-origin:0 0}
 </head>
 <body>
 <header>
-<h1>Your page, new hero</h1>
+<h1>Your landing page</h1>
 <div class="sizes" role="group" aria-label="Screen size">
 <button id="b-desktop" data-w="1440">Desktop</button><button id="b-tablet" data-w="820">Tablet</button><button id="b-phone" data-w="390">Phone</button>
 </div>
@@ -38,7 +38,7 @@ iframe{position:absolute;top:0;border:0;background:#fff;transform-origin:0 0}
 {
 const $=i=>document.getElementById(i),stage=$('stage'),frame=$('site'),btns=[...document.querySelectorAll('[data-w]')];
 let w=innerWidth<700?390:1440;
-const names=['Hero','Pain points','Challenges and solutions','Safari demand','Who it is for','Features','Packages','Comparison table','Premium bonus','Why international','Target customers','Why DUENCY','Meet the team','Portfolio','Video testimonial','Quote form','What is included','Reviews','Limited offer and demo form','FAQ','Extra offer','Footer'];
+const names=['Hero','Client meetings','Pain points','Challenges and solutions','Safari demand','Who it is for','Features','Packages','Comparison table','Premium bonus','Why international','Target customers','Why DUENCY','Meet the team','Portfolio','Video testimonial','Quote form','What is included','Reviews','Limited offer and demo form','FAQ','Extra offer','Footer'];
 const fit=()=>{
   const W=stage.clientWidth,H=stage.clientHeight,s=Math.min(1,W/w);
   frame.style.width=w+'px';frame.style.height=H/s+'px';

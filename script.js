@@ -182,7 +182,7 @@
 
     if (!root) return;
     var dots = root.querySelectorAll(".slide-dot");
-    var DELAY = 4500; // time per move, in milliseconds
+    var DELAY = Number(root.getAttribute("data-delay")) || 4500; // time per move, in milliseconds
     var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     var index = 0, stops = 0, timer = null, settling = null;
     var manual = root.hasAttribute("data-manual"); // no autoplay, so visitors can read

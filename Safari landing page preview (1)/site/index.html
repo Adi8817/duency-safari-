@@ -40,20 +40,15 @@
           <a href="#quote" class="btn btn-primary nav-cta">Get My Free Quote</a>
         </nav>
         <div class="header-actions">
-          <a href="tel:+918984315274" class="header-phone">
-            <svg
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            >
-              <path
-                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"
-              />
-            </svg>
-            +91-8984315274
+          <a
+            href="https://wa.me/917377411554"
+            class="header-phone"
+            target="_blank"
+            rel="noopener"
+            aria-label="Message us on WhatsApp: +91 73774 11554"
+          >
+            <svg viewBox="0 0 24 24" fill="#25D366" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" /></svg>
+            +91 73774 11554
           </a>
           <a href="#quote" class="btn btn-primary">Get My Free Quote</a>
           <button
@@ -177,28 +172,129 @@
               </div>
             </div>
             <div class="browser-body">
-              <!-- To add a website, copy an <img> line and change src, alt and data-url -->
-              <img
-                class="img-placeholder hero-slide is-active"
-                src="images/portfolio-lights-on-africa.webp"
-                alt="Lights On Africa safari website homepage"
+              <!-- To add a website, copy one <a class="hero-slide"> (change href, data-url, aria-label and the image) and one slide-dot button -->
+              <a
+                class="hero-slide is-active"
+                href="https://lightsonafrica.com"
+                target="_blank"
+                rel="noopener"
+                draggable="false"
                 data-url="lightsonafrica.com"
-                width="1817"
-                height="912"
-              />
-              <img
-                class="img-placeholder hero-slide"
-                src="images/portfolio-lund-big5-tours.webp"
-                alt="Lund Big5 Tours safari website homepage"
+                aria-label="Visit Lights on Africa (opens in a new tab)"
+              >
+                <img
+                  class="img-placeholder"
+                  src="images/portfolio-lights-on-africa.webp"
+                  alt="Lights on Africa website homepage"
+                  width="1817"
+                  height="912"
+                  draggable="false"
+                />
+              </a>
+              <a
+                class="hero-slide"
+                href="https://lundbig5tours.com"
+                target="_blank"
+                rel="noopener"
+                draggable="false"
                 data-url="lundbig5tours.com"
-                width="1816"
-                height="921"
-              />
+                aria-label="Visit Lund Big5 Tours (opens in a new tab)"
+              >
+                <img
+                  class="img-placeholder"
+                  src="images/portfolio-lund-big5-tours.webp"
+                  alt="Lund Big5 Tours website homepage"
+                  width="1816"
+                  height="921"
+                  draggable="false"
+                  fetchpriority="low"
+                />
+              </a>
+              <a
+                class="hero-slide"
+                href="https://www.elgoniasafaris.com/"
+                target="_blank"
+                rel="noopener"
+                draggable="false"
+                data-url="elgoniasafaris.com"
+                aria-label="Visit El Gonia Safaris (opens in a new tab)"
+              >
+                <img
+                  class="img-placeholder"
+                  src="images/portfolio-el-gonia-safaris.webp"
+                  alt="El Gonia Safaris website homepage"
+                  width="1200"
+                  height="603"
+                  draggable="false"
+                  fetchpriority="low"
+                />
+              </a>
+              <a
+                class="hero-slide"
+                href="https://www.curlisstourssafaris.com/"
+                target="_blank"
+                rel="noopener"
+                draggable="false"
+                data-url="curlisstourssafaris.com"
+                aria-label="Visit Curliss Tours &amp; Safaris (opens in a new tab)"
+              >
+                <img
+                  class="img-placeholder"
+                  src="images/portfolio-curliss-tours.webp"
+                  alt="Curliss Tours &amp; Safaris website homepage"
+                  width="1200"
+                  height="596"
+                  draggable="false"
+                  fetchpriority="low"
+                />
+              </a>
+              <a
+                class="hero-slide"
+                href="https://tanzanialocalguidedadventures.com/"
+                target="_blank"
+                rel="noopener"
+                draggable="false"
+                data-url="tanzanialocalguidedadventures.com"
+                aria-label="Visit Tanzania Local Guided Adventures (opens in a new tab)"
+              >
+                <img
+                  class="img-placeholder"
+                  src="images/portfolio-tanzania-local-guided.webp"
+                  alt="Tanzania Local Guided Adventures website homepage"
+                  width="1200"
+                  height="606"
+                  draggable="false"
+                  fetchpriority="low"
+                />
+              </a>
+              <a
+                class="hero-slide"
+                href="https://www.kenyaexpeditionltd.com/"
+                target="_blank"
+                rel="noopener"
+                draggable="false"
+                data-url="kenyaexpeditionltd.com"
+                aria-label="Visit Kenya Expedition Ltd (opens in a new tab)"
+              >
+                <img
+                  class="img-placeholder"
+                  src="images/portfolio-kenya-expedition.webp"
+                  alt="Kenya Expedition Ltd website homepage"
+                  width="1200"
+                  height="600"
+                  draggable="false"
+                  fetchpriority="low"
+                />
+              </a>
             </div>
           </div>
             <div class="slide-dots">
               <button type="button" class="slide-dot" aria-label="Show website 1: lightsonafrica.com" aria-current="true"></button>
               <button type="button" class="slide-dot" aria-label="Show website 2: lundbig5tours.com" aria-current="false"></button>
+              <button type="button" class="slide-dot" aria-label="Show website 3: elgoniasafaris.com" aria-current="false"></button>
+              <button type="button" class="slide-dot" aria-label="Show website 4: curlisstourssafaris.com" aria-current="false"></button>
+              <button type="button" class="slide-dot" aria-label="Show website 5: tanzanialocalguidedadventures.com" aria-current="false"></button>
+              <button type="button" class="slide-dot" aria-label="Show website 6: kenyaexpeditionltd.com" aria-current="false"></button>
             </div>
             <div class="hero-float f1">
             <span class="ico"
@@ -246,6 +342,174 @@
         </ul>
       </div>
     </div>
+
+    <!-- ============ CLIENT MEETINGS ============ -->
+    <section class="sec bg-white meet-sec" id="meetings" aria-labelledby="meetings-title">
+      <div class="wrap-wide">
+        <div class="sec-head center reveal">
+          <h2 class="h-lg" id="meetings-title">
+            We Have Successfully Partnered with
+            <span class="txt-orange">Safari &amp; Tour Businesses</span> Across
+            East Africa
+          </h2>
+        </div>
+
+        <!--
+          Real client meetings only. To add one, copy a <figure class="meet-card"> and one
+          slide-dot button. Any image shape fits whole. data-delay is the time per move (ms).
+        -->
+        <div
+          class="pf-carousel reveal"
+          data-delay="3500"
+          role="group"
+          aria-roledescription="carousel"
+          aria-label="Meetings with safari and tour businesses"
+        >
+          <div class="portfolio-scroll">
+            <figure class="meet-card">
+              <img
+                src="images/meetings/meeting-1.webp"
+                alt="DUENCY team members on a video call with Kingsone Safaris"
+                width="1100"
+                height="577"
+                loading="lazy"
+                draggable="false"
+              />
+            </figure>
+            <figure class="meet-card">
+              <img
+                src="images/meetings/meeting-2.webp"
+                alt="DUENCY team members on a video call with Tufike Tours"
+                width="980"
+                height="556"
+                loading="lazy"
+                draggable="false"
+              />
+            </figure>
+            <figure class="meet-card">
+              <img
+                src="images/meetings/meeting-3.webp"
+                alt="DUENCY team member on a video call with George Kanyi"
+                width="1100"
+                height="503"
+                loading="lazy"
+                draggable="false"
+              />
+            </figure>
+            <figure class="meet-card">
+              <img
+                src="images/meetings/meeting-4.webp"
+                alt="DUENCY team member on a video call with Michael Lund"
+                width="498"
+                height="372"
+                loading="lazy"
+                draggable="false"
+              />
+            </figure>
+            <figure class="meet-card">
+              <img
+                src="images/meetings/meeting-5.webp"
+                alt="DUENCY team member on a video call with a client in a striped T-shirt"
+                width="895"
+                height="463"
+                loading="lazy"
+                draggable="false"
+              />
+            </figure>
+            <figure class="meet-card">
+              <img
+                src="images/meetings/meeting-6.webp"
+                alt="DUENCY team on a video call with Nature Romp Safaris"
+                width="521"
+                height="462"
+                loading="lazy"
+                draggable="false"
+              />
+            </figure>
+            <figure class="meet-card">
+              <img
+                src="images/meetings/meeting-7.webp"
+                alt="DUENCY team member on a video call with Gabriel Meitiaki"
+                width="515"
+                height="447"
+                loading="lazy"
+                draggable="false"
+              />
+            </figure>
+            <figure class="meet-card">
+              <img
+                src="images/meetings/meeting-8.webp"
+                alt="DUENCY team member on a video call with Agostino Mwamba"
+                width="642"
+                height="423"
+                loading="lazy"
+                draggable="false"
+              />
+            </figure>
+            <figure class="meet-card">
+              <img
+                src="images/meetings/meeting-9.webp"
+                alt="DUENCY team member on a video call with Tierras Africa"
+                width="950"
+                height="390"
+                loading="lazy"
+                draggable="false"
+              />
+            </figure>
+            <figure class="meet-card">
+              <img
+                src="images/meetings/meeting-10.webp"
+                alt="DUENCY team on a video call with Christopher Muiruri Mwendia and a colleague"
+                width="905"
+                height="517"
+                loading="lazy"
+                draggable="false"
+              />
+            </figure>
+          </div>
+          <div class="pf-nav">
+            <button type="button" class="pf-prev" aria-label="Previous meetings">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.4"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m15 18-6-6 6-6" />
+              </svg>
+            </button>
+            <div class="pf-dots">
+              <button type="button" class="slide-dot" aria-label="Go to position 1" aria-current="true"></button>
+              <button type="button" class="slide-dot" aria-label="Go to position 2" aria-current="false"></button>
+              <button type="button" class="slide-dot" aria-label="Go to position 3" aria-current="false"></button>
+              <button type="button" class="slide-dot" aria-label="Go to position 4" aria-current="false"></button>
+              <button type="button" class="slide-dot" aria-label="Go to position 5" aria-current="false"></button>
+              <button type="button" class="slide-dot" aria-label="Go to position 6" aria-current="false"></button>
+              <button type="button" class="slide-dot" aria-label="Go to position 7" aria-current="false"></button>
+              <button type="button" class="slide-dot" aria-label="Go to position 8" aria-current="false"></button>
+              <button type="button" class="slide-dot" aria-label="Go to position 9" aria-current="false"></button>
+              <button type="button" class="slide-dot" aria-label="Go to position 10" aria-current="false"></button>
+            </div>
+            <button type="button" class="pf-next" aria-label="Next meetings">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.4"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m9 18 6-6-6-6" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <!-- ============ PAIN POINTS ============ -->
     <section class="sec bg-cream pain-sec">
@@ -329,7 +593,7 @@
     <!-- ============ CHALLENGES + SOLUTIONS ============ -->
     <section class="sec bg-white familiar-sec">
       <div class="wrap">
-        <div class="sec-head reveal">
+        <div class="sec-head center reveal">
           <span class="eyebrow"><span class="dot"></span> Sound familiar?</span>
           <h2 class="h-lg">
             If these are the challenges you're facing,
@@ -358,11 +622,7 @@
             <div class="ct">
               <strong
                 >"There are too many safari companies — that's why I'm not
-                getting <em class="hl">quality leads</em>."</strong
-              ><span
-                >Competition isn't the problem. A website that out-converts
-                theirs is the answer.</span
-              >
+                getting <em class="hl">quality leads</em>."</strong>
             </div>
             <span class="sol"
               ><svg
@@ -392,11 +652,7 @@
             <div class="ct">
               <strong
                 >"I tried another agency before and they failed me — <em class="hl">no results
-                delivered</em>."</strong
-              ><span
-                >We work only with safari businesses and are measured on the
-                leads you actually get.</span
-              >
+                delivered</em>."</strong>
             </div>
             <span class="sol"
               ><svg
@@ -425,11 +681,7 @@
             ></span>
             <div class="ct">
               <strong
-                >"A safari website is <em class="hl">too expensive</em> for my business."</strong
-              ><span
-                >Flexible pricing from $500, custom-coded, with no recurring
-                fees and no surprise costs.</span
-              >
+                >"A safari website is <em class="hl">too expensive</em> for my business."</strong>
             </div>
             <span class="sol"
               ><svg
@@ -459,11 +711,7 @@
             <div class="ct">
               <strong
                 >"I don't know how to generate leads or <em class="hl">reach international
-                travellers</em>."</strong
-              ><span
-                >We build the foundation that makes SEO, Google &amp; Facebook
-                ads actually convert into bookings.</span
-              >
+                travellers</em>."</strong>
             </div>
             <span class="sol"
               ><svg
@@ -493,11 +741,7 @@
             <div class="ct">
               <strong
                 >"It's all <em class="hl">too technical</em> — I have no idea where to even
-                start."</strong
-              ><span
-                >You don't need any technical knowledge. We handle everything
-                end-to-end and hand you a simple admin panel.</span
-              >
+                start."</strong>
             </div>
             <span class="sol"
               ><svg
@@ -527,11 +771,7 @@
             <div class="ct">
               <strong
                 >"My current website looks outdated and <em class="hl">never brings me a single
-                enquiry</em>."</strong
-              ><span
-                >We redesign it into a fast, modern, trust-building machine that
-                turns visitors into leads.</span
-              >
+                enquiry</em>."</strong>
             </div>
             <span class="sol"
               ><svg
@@ -720,7 +960,7 @@
       <div class="wrap">
         <div class="sec-head center reveal">
           <span class="eyebrow"><span class="dot"></span> Who this is for</span>
-          <h2 class="h-lg">Built for safari owners ready to grow online</h2>
+          <h2 class="h-lg">Built for safari owners <span class="txt-orange">ready to grow online</span></h2>
           <p class="lead">
             Whether you want a brand-new website from scratch or a redesign of
             your existing one, we'll get you to a professional, high-converting
@@ -1058,7 +1298,7 @@
             ><span class="dot"></span> Simple, one-time pricing</span
           >
           <h2 class="h-lg">
-            Choose the package that fits your safari business
+            Choose the package that <span class="txt-orange">fits your safari business</span>
           </h2>
           <p class="lead">
             Two clear options — both custom-coded, both one-time. No
@@ -1422,7 +1662,7 @@
       <div class="wrap">
         <div class="sec-head center reveal">
           <span class="eyebrow"><span class="dot"></span> Side by side</span>
-          <h2 class="h-lg">Professional vs Premium — what's included</h2>
+          <h2 class="h-lg">Professional vs Premium — <span class="txt-orange">what's included</span></h2>
           <p class="lead">
             A clear look at exactly what you get in each plan, so you can choose
             with confidence.
@@ -1853,7 +2093,7 @@
           >
           <h2 class="h-lg">
             <span>After Your Website Redesign,</span>
-            <span>Here's Where Your Tourists Will Come From</span>
+            <span>Here's <span class="txt-orange">Where Your Tourists Will Come From</span></span>
           </h2>
           <p class="lead">
             High-value, frequent travellers from these countries are ready to
@@ -1935,7 +2175,7 @@
           <span class="eyebrow"><span class="dot"></span> Why DUENCY</span>
           <h2 class="h-lg">
             <span>Why Safari Businesses in Kenya &amp; Tanzania</span>
-            <span>Choose Us to Design Their Website</span>
+            <span><span class="txt-orange">Choose Us</span> to Design Their Website</span>
           </h2>
         </div>
 
@@ -2228,7 +2468,7 @@
           <span class="eyebrow on-dark"
             ><span class="dot"></span> Our work</span
           >
-          <h2 class="h-lg">Safari websites we've designed &amp; launched</h2>
+          <h2 class="h-lg">Safari websites we've <span class="txt-orange">designed &amp; launched</span></h2>
           <p class="lead">
             Real safari businesses, real websites built to convert. Scroll
             through a few of them.
@@ -2242,7 +2482,7 @@
           role="region"
           aria-label="Websites we have designed"
         >
-          <!-- To show a screenshot, replace a card's <span class="pf-name"> with an <img> like the first two cards. To add a card, also copy one slide-dot button. -->
+          <!-- To add a website, copy one pf-card (change the screenshot, address, name, line of text and both links) and one slide-dot button. -->
           <div class="portfolio-scroll">
               <div class="pf-card">
                 <div class="pf-bar">
@@ -2253,7 +2493,15 @@
                   </div>
                   <span class="u">lightsonafrica.com</span>
                 </div>
-                <div class="pf-shot">
+                <a
+                  class="pf-shot"
+                  href="https://lightsonafrica.com"
+                  target="_blank"
+                  rel="noopener"
+                  draggable="false"
+                  tabindex="-1"
+                  aria-hidden="true"
+                >
                   <img
                     src="images/portfolio-lights-on-africa.webp"
                     width="1816"
@@ -2262,7 +2510,7 @@
                     loading="lazy"
                     draggable="false"
                   />
-                </div>
+                </a>
                 <div class="pf-foot">
                   <div>
                     <div class="nm">Lights on Africa</div>
@@ -2273,8 +2521,8 @@
                     target="_blank"
                     rel="noopener"
                     draggable="false"
-                    aria-label="Visit Lights on Africa"
-                    >Visit
+                    aria-label="Visit Website: Lights on Africa"
+                    >Visit Website
                     <svg
                       viewBox="0 0 24 24"
                       fill="none"
@@ -2295,7 +2543,15 @@
                   </div>
                   <span class="u">lundbig5tours.com</span>
                 </div>
-                <div class="pf-shot">
+                <a
+                  class="pf-shot"
+                  href="https://lundbig5tours.com"
+                  target="_blank"
+                  rel="noopener"
+                  draggable="false"
+                  tabindex="-1"
+                  aria-hidden="true"
+                >
                   <img
                     src="images/portfolio-lund-big5-tours.webp"
                     width="1816"
@@ -2304,7 +2560,7 @@
                     loading="lazy"
                     draggable="false"
                   />
-                </div>
+                </a>
                 <div class="pf-foot">
                   <div>
                     <div class="nm">Lund Big5 Tours</div>
@@ -2315,8 +2571,8 @@
                     target="_blank"
                     rel="noopener"
                     draggable="false"
-                    aria-label="Visit Lund Big5 Tours"
-                    >Visit
+                    aria-label="Visit Website: Lund Big5 Tours"
+                    >Visit Website
                     <svg
                       viewBox="0 0 24 24"
                       fill="none"
@@ -2335,23 +2591,38 @@
                     ><i></i
                     ><i></i>
                   </div>
-                  <span class="u">kileleclimb.com</span>
+                  <span class="u">elgoniasafaris.com</span>
                 </div>
-                <div class="pf-shot">
-                  <span class="pf-name" aria-hidden="true">Kilele Climb</span>
-                </div>
+                <a
+                  class="pf-shot"
+                  href="https://www.elgoniasafaris.com/"
+                  target="_blank"
+                  rel="noopener"
+                  draggable="false"
+                  tabindex="-1"
+                  aria-hidden="true"
+                >
+                  <img
+                    src="images/portfolio-el-gonia-safaris.webp"
+                    width="1200"
+                    height="603"
+                    alt="El Gonia Safaris website screenshot"
+                    loading="lazy"
+                    draggable="false"
+                  />
+                </a>
                 <div class="pf-foot">
                   <div>
-                    <div class="nm">Kilele Climb</div>
-                    <div class="vt">Mountain trekking &amp; safari</div>
+                    <div class="nm">El Gonia Safaris</div>
+                    <div class="vt">Your trusted travel solutions partner</div>
                   </div>
                   <a
-                    href="https://kileleclimb.com"
+                    href="https://www.elgoniasafaris.com/"
                     target="_blank"
                     rel="noopener"
                     draggable="false"
-                    aria-label="Visit Kilele Climb"
-                    >Visit
+                    aria-label="Visit Website: El Gonia Safaris"
+                    >Visit Website
                     <svg
                       viewBox="0 0 24 24"
                       fill="none"
@@ -2372,21 +2643,36 @@
                   </div>
                   <span class="u">curlisstourssafaris.com</span>
                 </div>
-                <div class="pf-shot">
-                  <span class="pf-name" aria-hidden="true">Curliss Tours &amp; Safaris</span>
-                </div>
+                <a
+                  class="pf-shot"
+                  href="https://www.curlisstourssafaris.com/"
+                  target="_blank"
+                  rel="noopener"
+                  draggable="false"
+                  tabindex="-1"
+                  aria-hidden="true"
+                >
+                  <img
+                    src="images/portfolio-curliss-tours.webp"
+                    width="1200"
+                    height="596"
+                    alt="Curliss Tours &amp; Safaris website screenshot"
+                    loading="lazy"
+                    draggable="false"
+                  />
+                </a>
                 <div class="pf-foot">
                   <div>
                     <div class="nm">Curliss Tours &amp; Safaris</div>
                     <div class="vt">Tailor-made tour packages</div>
                   </div>
                   <a
-                    href="https://curlisstourssafaris.com"
+                    href="https://www.curlisstourssafaris.com/"
                     target="_blank"
                     rel="noopener"
                     draggable="false"
-                    aria-label="Visit Curliss Tours &amp; Safaris"
-                    >Visit
+                    aria-label="Visit Website: Curliss Tours &amp; Safaris"
+                    >Visit Website
                     <svg
                       viewBox="0 0 24 24"
                       fill="none"
@@ -2407,21 +2693,36 @@
                   </div>
                   <span class="u">tanzanialocalguidedadventures.com</span>
                 </div>
-                <div class="pf-shot">
-                  <span class="pf-name" aria-hidden="true">Tanzania Local Guided Adventures</span>
-                </div>
+                <a
+                  class="pf-shot"
+                  href="https://tanzanialocalguidedadventures.com/"
+                  target="_blank"
+                  rel="noopener"
+                  draggable="false"
+                  tabindex="-1"
+                  aria-hidden="true"
+                >
+                  <img
+                    src="images/portfolio-tanzania-local-guided.webp"
+                    width="1200"
+                    height="606"
+                    alt="Tanzania Local Guided Adventures website screenshot"
+                    loading="lazy"
+                    draggable="false"
+                  />
+                </a>
                 <div class="pf-foot">
                   <div>
                     <div class="nm">Tanzania Local Guided Adventures</div>
                     <div class="vt">Guided Tanzania expeditions</div>
                   </div>
                   <a
-                    href="https://tanzanialocalguidedadventures.com"
+                    href="https://tanzanialocalguidedadventures.com/"
                     target="_blank"
                     rel="noopener"
                     draggable="false"
-                    aria-label="Visit Tanzania Local Guided Adventures"
-                    >Visit
+                    aria-label="Visit Website: Tanzania Local Guided Adventures"
+                    >Visit Website
                     <svg
                       viewBox="0 0 24 24"
                       fill="none"
@@ -2442,21 +2743,36 @@
                   </div>
                   <span class="u">kenyaexpeditionltd.com</span>
                 </div>
-                <div class="pf-shot">
-                  <span class="pf-name" aria-hidden="true">Kenya Expedition Ltd</span>
-                </div>
+                <a
+                  class="pf-shot"
+                  href="https://www.kenyaexpeditionltd.com/"
+                  target="_blank"
+                  rel="noopener"
+                  draggable="false"
+                  tabindex="-1"
+                  aria-hidden="true"
+                >
+                  <img
+                    src="images/portfolio-kenya-expedition.webp"
+                    width="1200"
+                    height="600"
+                    alt="Kenya Expedition Ltd website screenshot"
+                    loading="lazy"
+                    draggable="false"
+                  />
+                </a>
                 <div class="pf-foot">
                   <div>
                     <div class="nm">Kenya Expedition Ltd</div>
                     <div class="vt">Kenya safari specialists</div>
                   </div>
                   <a
-                    href="https://kenyaexpeditionltd.com"
+                    href="https://www.kenyaexpeditionltd.com/"
                     target="_blank"
                     rel="noopener"
                     draggable="false"
-                    aria-label="Visit Kenya Expedition Ltd"
-                    >Visit
+                    aria-label="Visit Website: Kenya Expedition Ltd"
+                    >Visit Website
                     <svg
                       viewBox="0 0 24 24"
                       fill="none"
@@ -2531,7 +2847,7 @@
           <span class="eyebrow on-dark"
             ><span class="dot"></span> Hear it from them</span
           >
-          <h2 class="h-lg">What our safari clients say about us</h2>
+          <h2 class="h-lg">What our <span class="txt-orange">safari clients say</span> about us</h2>
           <p class="lead">
             A real client shares their experience working with DUENCY on their
             safari website.
@@ -2709,7 +3025,7 @@
               we'll knock <b>$200 off</b> your total website cost.</span
             >
           </div>
-          <h2>Get a free consultation &amp; your $200 discount</h2>
+          <h2>Get a free consultation &amp; your <span class="txt-orange">$200 discount</span></h2>
           <p>
             Tell us a little about your safari business. We'll review your
             needs, share a custom quote, and apply your $200 coupon — no
@@ -2995,7 +3311,7 @@
         <div class="sec-head center reveal">
           <span class="eyebrow"><span class="dot"></span> All included</span>
           <h2 class="h-lg">
-            Everything you get when you book your quote today
+            Everything you get when you <span class="txt-orange">book your quote today</span>
           </h2>
           <p class="lead">
             No nickel-and-diming. These come standard with your DUENCY safari
@@ -3196,7 +3512,7 @@
           <span class="eyebrow on-dark"
             ><span class="dot"></span> Loved by safari owners</span
           >
-          <h2 class="h-lg">What our safari clients say</h2>
+          <h2 class="h-lg">What our <span class="txt-orange">safari clients say</span></h2>
           <p class="lead">
             Real feedback from safari businesses across East Africa — over
             WhatsApp.
@@ -3204,10 +3520,9 @@
         </div>
 
         <!--
-          DEMO IMAGES: replace before launch.
-          Save each real WhatsApp screenshot over a demo file in images/whatsapp/
-          (feedback-1.png, feedback-2.png ...) and update its alt text.
-          To add more, copy an fb-card link and one slide-dot button.
+          Real client WhatsApp screenshots, with phone numbers hidden.
+          To add one, hide its phone number first, save it in images/whatsapp/,
+          then copy an fb-card link and one slide-dot button.
         -->
         <div
           class="pf-carousel reveal"
@@ -3216,62 +3531,52 @@
           data-manual
         >
           <div class="portfolio-scroll">
-            <a class="fb-card" href="images/whatsapp/feedback-1.png" draggable="false">
+            <a class="fb-card" href="images/whatsapp/feedback-1.webp" draggable="false">
               <img
-                src="images/whatsapp/feedback-1.png"
-                width="1080"
-                height="1920"
-                alt="Demo placeholder 1 for a client WhatsApp screenshot"
+                src="images/whatsapp/feedback-1.webp"
+                width="1049"
+                height="828"
+                alt="WhatsApp chat with Nelly, who writes: I&rsquo;m transferring the deposit in a minute. Thanks"
                 loading="lazy"
                 draggable="false"
               />
             </a>
-            <a class="fb-card" href="images/whatsapp/feedback-2.png" draggable="false">
+            <a class="fb-card" href="images/whatsapp/feedback-2.webp" draggable="false">
               <img
-                src="images/whatsapp/feedback-2.png"
-                width="1080"
-                height="1920"
-                alt="Demo placeholder 2 for a client WhatsApp screenshot"
+                src="images/whatsapp/feedback-2.webp"
+                width="1046"
+                height="831"
+                alt="WhatsApp chat with Aloyce, a client in Tanzania, sharing a payment confirmation: Hi, the remaining balance is paid"
                 loading="lazy"
                 draggable="false"
               />
             </a>
-            <a class="fb-card" href="images/whatsapp/feedback-3.png" draggable="false">
+            <a class="fb-card" href="images/whatsapp/feedback-3.webp" draggable="false">
               <img
-                src="images/whatsapp/feedback-3.png"
-                width="1080"
-                height="1920"
-                alt="Demo placeholder 3 for a client WhatsApp screenshot"
+                src="images/whatsapp/feedback-3.webp"
+                width="1056"
+                height="831"
+                alt="WhatsApp chat with a client in Kenya, sharing a payment confirmation to DUENCY"
                 loading="lazy"
                 draggable="false"
               />
             </a>
-            <a class="fb-card" href="images/whatsapp/feedback-4.png" draggable="false">
+            <a class="fb-card" href="images/whatsapp/feedback-4.webp" draggable="false">
               <img
-                src="images/whatsapp/feedback-4.png"
-                width="1080"
-                height="1920"
-                alt="Demo placeholder 4 for a client WhatsApp screenshot"
+                src="images/whatsapp/feedback-4.webp"
+                width="1050"
+                height="830"
+                alt="WhatsApp chat with Michael J. Lund of Lund Big5 Tours Limited, who writes: I appreciate your corporation"
                 loading="lazy"
                 draggable="false"
               />
             </a>
-            <a class="fb-card" href="images/whatsapp/feedback-5.png" draggable="false">
+            <a class="fb-card" href="images/whatsapp/feedback-5.webp" draggable="false">
               <img
-                src="images/whatsapp/feedback-5.png"
-                width="1080"
-                height="1920"
-                alt="Demo placeholder 5 for a client WhatsApp screenshot"
-                loading="lazy"
-                draggable="false"
-              />
-            </a>
-            <a class="fb-card" href="images/whatsapp/feedback-6.png" draggable="false">
-              <img
-                src="images/whatsapp/feedback-6.png"
-                width="1080"
-                height="1920"
-                alt="Demo placeholder 6 for a client WhatsApp screenshot"
+                src="images/whatsapp/feedback-5.webp"
+                width="1057"
+                height="831"
+                alt="WhatsApp chat with Boniface, a client in Kenya, about payment and the timeline for a website redesign"
                 loading="lazy"
                 draggable="false"
               />
@@ -3297,7 +3602,6 @@
               <button type="button" class="slide-dot" aria-label="Go to position 3" aria-current="false"></button>
               <button type="button" class="slide-dot" aria-label="Go to position 4" aria-current="false"></button>
               <button type="button" class="slide-dot" aria-label="Go to position 5" aria-current="false"></button>
-              <button type="button" class="slide-dot" aria-label="Go to position 6" aria-current="false"></button>
             </div>
             <button type="button" class="pf-next" aria-label="Next screenshots">
               <svg
@@ -3315,7 +3619,7 @@
           </div>
         </div>
         <dialog class="fb-zoom" aria-label="WhatsApp screenshot">
-          <img src="images/whatsapp/feedback-1.png" alt="" loading="lazy" />
+          <img src="images/whatsapp/feedback-1.webp" alt="" loading="lazy" />
           <button type="button" class="fb-close" aria-label="Close">
             <svg
               viewBox="0 0 24 24"
@@ -3355,7 +3659,7 @@
             ><span class="live"></span> LIMITED — ONLY 5 PROJECTS THIS
             MONTH</span
           >
-          <h2>Book your demo website today &amp; lock in $200 off</h2>
+          <h2>Book your demo website today &amp; <span class="txt-orange">lock in $200 off</span></h2>
           <p>
             To give every safari client our full attention, we only take
             <b>5 new projects each month</b>. After your free meeting with us,
@@ -3586,7 +3890,7 @@
       <div class="wrap">
         <div class="sec-head center reveal">
           <span class="eyebrow"><span class="dot"></span> Got questions?</span>
-          <h2 class="h-lg">Everything safari owners ask us before starting</h2>
+          <h2 class="h-lg">Everything safari owners <span class="txt-orange">ask us before starting</span></h2>
           <p class="lead">
             Still unsure? Here are the answers to the questions we hear most —
             and you can always message us on WhatsApp.
@@ -3817,9 +4121,9 @@
       <div class="wrap-wide extra-inner">
         <div class="reveal">
           <h2>
-            Choose Our Premium Package &amp; Get a
-            <span class="nb">30-Day</span> Free SEO Trial, 1 Year Free Domain,
-            Hosting &amp; SSL, Plus 3 Months Free Maintenance
+            Choose Our <span class="key">Premium</span> Package &amp; Get a
+            <span class="nb">30-Day</span> Free SEO Trial, <span class="nb">1 Year</span> Free Domain,
+            Hosting &amp; SSL, Plus <span class="nb">3 Months</span> Free Maintenance
           </h2>
           <p>
             Choose our Premium package and we'll include a
@@ -3937,7 +4241,7 @@
           </nav>
           <div class="footer-col footer-contact">
             <h4>Get in Touch</h4>
-            <a href="mailto:safari@duency.com">
+            <div class="ci ft-mail">
               <span class="ft-ico"
                 ><svg
                   viewBox="0 0 24 24"
@@ -3953,9 +4257,11 @@
                 </svg></span
               >
               <span class="ft-txt"
-                ><small>Email</small>safari@duency.com</span
+                ><small>Email</small
+                ><a href="mailto:safari@duency.com">safari@duency.com</a
+                ><a href="mailto:deepak@seofaceup.com">deepak@seofaceup.com</a></span
               >
-            </a>
+            </div>
             <div class="ci">
               <span class="ft-ico"
                 ><svg
